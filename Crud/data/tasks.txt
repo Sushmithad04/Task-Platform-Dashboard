@@ -1,0 +1,7 @@
+# Task Manager Storage File v1.0
+# Format: ID|Title|Description|Category|Priority|Status|DueDate|CreatedAt|UpdatedAt
+# Last saved: 2026-08-03T18:40:24.376535900
+2|Exception & Error Recovery|Handle FileNotFoundException, IOException, and corrupted lines gracefully|Security|HIGH|COMPLETED|2026-08-05|2026-08-03T10:30|2026-08-03T18:31
+3|Swing Desktop GUI Dashboard|Build responsive task management dashboard with table renderer and statistics cards|UI Design|MEDIUM|ARCHIVED|2026-08-08|2026-08-03T11:00|2026-08-03T18:38:49.961884600
+4|Automated Test Suite Verification|Validate file creation, reading, update persistence, and deletion logic|QA Testing|HIGH|PENDING|2026-08-10|2026-08-03T11:30|2026-08-03T11:30
+5|cloud||security|HIGH|IN_PROGRESS|2026-08-21|2026-08-03T18:40:10.530270|2026-08-03T18:40:24.376535900
